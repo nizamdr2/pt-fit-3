@@ -2,12 +2,12 @@
 <html lang="ms">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#172b35"><meta name="description" content="Pelan latihan gym 8 minggu untuk Ejam.">
+<meta name="theme-color" content="#172b35"><meta name="description" content="Pelan latihan gym 8 minggu untuk membantu perjalanan kecergasan anda.">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
-<title>Ejam Fit</title>
+<title>IRON PULSE</title>
 <style>
-:root{--ink:#172b35;--green:#168653;--bg:#f3f7f5;--muted:#64747a}
+:root{--ink:#102832;--green:#08a84f;--bg:#f3f7f5;--muted:#64747a}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:#19282d;font:16px system-ui,-apple-system,Segoe UI,sans-serif}
 header{background:var(--ink);color:white;padding:25px 18px 30px;border-radius:0 0 25px 25px}
 header small{letter-spacing:.12em;color:#c6d9de;font-weight:700}h1{font-size:30px;margin:6px 0}header p{margin:0;color:#d7e4e7}
@@ -26,7 +26,7 @@ select,input{width:100%;padding:12px;border:1px solid #d5dfdc;border-radius:11px
 footer{text-align:center;padding:22px;color:var(--muted);font-size:12px}
 </style></head>
 <body>
-<header><small>YOUR PERSONAL GYM PLAN</small><h1>EJAM FIT 💪</h1><p>Stronger every week · Beginner · 8 minggu</p></header>
+<header><small>YOUR PERSONAL GYM PLAN</small><h1>IRON PULSE</h1><p>Stronger every week · Beginner · 8 minggu</p></header>
 <main>
 <div class="stats"><div class="stat"><b>3× / minggu</b><span class="muted">Isnin · Rabu · Jumaat</span></div><div class="stat"><b>45–60 min</b><span class="muted">Anggaran setiap sesi</span></div></div>
 <h2>Program minggu</h2><select id="week" aria-label="Pilih minggu"></select>
@@ -36,7 +36,7 @@ footer{text-align:center;padding:22px;color:var(--muted);font-size:12px}
 <h2>Cardio selepas beban</h2><div class="panel"><b>Treadmill · 20 minit</b><p class="muted">5 minit perlahan → 10 minit sederhana → 5 minit perlahan. Mulakan tanpa incline dan ikut kemampuan.</p></div>
 <h2>Rekod berat badan</h2><div class="panel"><div class="row"><input id="weight" type="number" min="1" max="300" step=".1" placeholder="Berat (kg)"><button class="primary" id="saveWeight">Simpan</button></div><div id="weights" class="muted" style="margin-top:12px">Belum ada rekod.</div></div>
 <h2>Keselamatan</h2><div class="note">Mulakan dengan beban ringan dan utamakan teknik. Berhenti jika sakit tajam, pening atau sesak nafas luar biasa. Minta jurulatih semak tetapan mesin dan postur jika tidak pasti.</div>
-</main><footer>Ejam Fit · Rekod disimpan pada peranti ini. Pasang melalui Chrome → menu ⋮ → Install app / Add to Home screen.</footer>
+</main><footer>IRON PULSE · Rekod disimpan pada peranti ini. Pasang melalui Chrome → menu ⋮ → Install app / Add to Home screen.</footer>
 <script>
 const plans={A:[["Leg Press","Kaki & paha","Turunkan platform terkawal; lutut ikut arah jari kaki dan jangan kunci lutut."],["Chest Press","Dada & triceps","Laraskan pemegang paras dada; tolak dan kembali perlahan, jangan hentak."],["Lat Pulldown","Belakang & biceps","Tarik bar ke dada atas; siku ke bawah, jangan tarik ke belakang leher."],["Seated Leg Curl","Belakang paha","Pastikan pad sesuai; tarik tumit ke bawah dan kembali perlahan."],["Seated Cable Row","Belakang","Duduk tegak; tarik ke arah perut tanpa menghayun badan."]],B:[["Leg Extension","Paha depan","Luruskan kaki terkawal; jangan tendang atau hentak beban."],["Shoulder Press","Bahu & triceps","Tolak ke atas tanpa melengkungkan belakang; guna julat selesa."],["Glute Bridge","Punggung & pinggul","Baring, lutut bengkok; angkat pinggul tanpa melengkungkan pinggang berlebihan."],["Seated Cable Row","Belakang","Tarik pemegang ke arah perut; kekalkan badan stabil."],["Triceps Pushdown","Belakang lengan","Siku rapat badan; tolak tali ke bawah dan kembali perlahan."]]};
 let day="A";const $=id=>document.getElementById(id);
