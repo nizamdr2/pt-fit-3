@@ -2,28 +2,14 @@
 <html lang="ms">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#172b35"><meta name="description" content="Pelan latihan gym 8 minggu untuk membantu perjalanan kecergasan anda.">
-<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png">
-<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#102832"><meta name="description" content="IRON PULSE — panduan latihan gym, video demonstrasi dan rekod kecergasan.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <title>IRON PULSE</title>
 <style>
-:root{--ink:#102832;--green:#08a84f;--bg:#f3f7f5;--muted:#64747a}
+:root{--ink:#102832;--green:#08a84f;--bg:#f3f7f5;--muted:#64747a;--line:#dce5e1}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:#19282d;font:16px system-ui,-apple-system,Segoe UI,sans-serif}
-header{background:var(--ink);color:white;padding:25px 18px 30px;border-radius:0 0 25px 25px}
-header small{letter-spacing:.12em;color:#c6d9de;font-weight:700}h1{font-size:30px;margin:6px 0}header p{margin:0;color:#d7e4e7}
-main{max-width:680px;margin:auto;padding:16px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:-10px}
-.stat,.panel,.exercise{background:white;border-radius:16px;padding:15px;box-shadow:0 2px 10px #122a3510}
-.stat b{display:block;font-size:22px;color:var(--ink)}.muted{font-size:13px;color:var(--muted)}
-h2{font-size:19px;margin:22px 0 10px}.tabs{display:flex;gap:8px}
-button,select,input{font:inherit}button{border:0;border-radius:12px;padding:12px 15px;font-weight:700}
-.tabs button{flex:1;background:#e3eae7;color:var(--ink)}.tabs button.active,.primary{background:var(--green);color:white}
-select,input{width:100%;padding:12px;border:1px solid #d5dfdc;border-radius:11px;background:white}
-.exercise{display:flex;gap:12px;align-items:flex-start;margin:9px 0;padding:13px}
-.exercise input{width:22px;height:22px;accent-color:var(--green);margin-top:2px}
-.exercise strong{display:block}.exercise p{margin:5px 0 0}.full{width:100%;margin-top:10px}
-.progress{height:9px;background:#e3eae7;border-radius:20px;overflow:hidden;margin:10px 0}.bar{height:100%;background:var(--green);width:0}
-.row{display:flex;gap:8px}.row>*{flex:1}.note{background:#dff3e8;padding:13px;border-radius:12px;font-size:14px;line-height:1.5}
-footer{text-align:center;padding:22px;color:var(--muted);font-size:12px}
+header{background:var(--ink);color:white;padding:25px 18px 30px;border-radius:0 0 25px 25px}header small{letter-spacing:.12em;color:#c6d9de;font-weight:700}h1{font-size:30px;margin:6px 0}header p{margin:0;color:#d7e4e7}
+main{max-width:720px;margin:auto;padding:16px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:-10px}.stat,.panel,.exercise,.video-panel{background:white;border-radius:16px;padding:15px;box-shadow:0 2px 10px #122a3510}.stat b{display:block;font-size:22px;color:var(--ink)}.muted{font-size:13px;color:var(--muted)}h2{font-size:19px;margin:22px 0 10px}.tabs{display:flex;gap:8px}button,select,input{font:inherit}button{border:0;border-radius:12px;padding:12px 15px;font-weight:700;cursor:pointer}.tabs button{flex:1;background:#e3eae7;color:var(--ink)}.tabs button.active,.primary{background:var(--green);color:white}select,input{width:100%;padding:12px;border:1px solid #d5dfdc;border-radius:11px;background:white}.exercise{display:flex;gap:12px;align-items:flex-start;margin:9px 0;padding:13px}.exercise input{width:22px;height:22px;accent-color:var(--green);margin-top:2px}.exercise strong{display:block}.exercise p{margin:5px 0 0}.exercise-main{flex:1;min-width:0}.video-btn{margin-top:10px;background:#e5f5ec;color:#08783b;padding:9px 12px;font-size:14px}.full{width:100%;margin-top:10px}.progress{height:9px;background:#e3eae7;border-radius:20px;overflow:hidden;margin:10px 0}.bar{height:100%;background:var(--green);width:0}.row{display:flex;gap:8px}.row>*{flex:1}.note{background:#dff3e8;padding:13px;border-radius:12px;font-size:14px;line-height:1.5}.video-panel{margin:12px 0;border:1px solid #cfe6d9}.video-panel h3{margin:0 0 5px;font-size:17px}.video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#071b22;border-radius:12px;overflow:hidden;margin-top:12px}.video-frame iframe{width:100%;height:100%;border:0}.video-hint{font-size:12px;color:var(--muted);line-height:1.5;margin:9px 0 0}.hidden{display:none}footer{text-align:center;padding:22px;color:var(--muted);font-size:12px}
 </style></head>
 <body>
 <header><small>YOUR PERSONAL GYM PLAN</small><h1>IRON PULSE</h1><p>Stronger every week · Beginner · 8 minggu</p></header>
@@ -33,22 +19,35 @@ footer{text-align:center;padding:22px;color:var(--muted);font-size:12px}
 <h2>Pilih workout</h2><div class="tabs"><button id="btnA" class="active">Workout A</button><button id="btnB">Workout B</button></div>
 <div class="panel" style="margin-top:10px"><b id="dayTitle">Isnin / Jumaat</b><div class="muted">2 set · 10–12 ulangan · Rehat 60–90 saat</div><div class="progress"><div class="bar" id="bar"></div></div><b id="count">0/5 selesai</b></div>
 <div id="list"></div><button class="full" id="reset">Reset sesi</button>
+<section class="video-panel" id="videoPanel"><h3 id="videoTitle">Video demonstrasi senaman</h3><div class="muted" id="videoSub">Pilih “Tonton video” pada senaman untuk memaparkan demonstrasi di sini.</div><div class="video-frame"><iframe id="player" src="https://www.youtube-nocookie.com/embed/c5LkcjEeNlo?rel=0" title="Panduan menggunakan mesin gym untuk beginner" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="video-hint">Video oleh Joanna Soh Official: panduan asas penggunaan mesin gym. Video dimainkan terus di dalam aplikasi apabila sambungan internet tersedia. Bab video bergantung pada senaman yang dipilih.</p></section>
 <h2>Cardio selepas beban</h2><div class="panel"><b>Treadmill · 20 minit</b><p class="muted">5 minit perlahan → 10 minit sederhana → 5 minit perlahan. Mulakan tanpa incline dan ikut kemampuan.</p></div>
 <h2>Rekod berat badan</h2><div class="panel"><div class="row"><input id="weight" type="number" min="1" max="300" step=".1" placeholder="Berat (kg)"><button class="primary" id="saveWeight">Simpan</button></div><div id="weights" class="muted" style="margin-top:12px">Belum ada rekod.</div></div>
-<h2>Keselamatan</h2><div class="note">Mulakan dengan beban ringan dan utamakan teknik. Berhenti jika sakit tajam, pening atau sesak nafas luar biasa. Minta jurulatih semak tetapan mesin dan postur jika tidak pasti.</div>
-</main><footer>IRON PULSE · Rekod disimpan pada peranti ini. Pasang melalui Chrome → menu ⋮ → Install app / Add to Home screen.</footer>
+<h2>Keselamatan</h2><div class="note">Mulakan dengan beban ringan dan utamakan teknik. Berhenti jika sakit tajam, pening atau sesak nafas luar biasa. Minta jurulatih semak tetapan mesin dan postur jika tidak pasti. Pastikan tetapan mesin sesuai dengan badan sebelum mula.</div>
+</main><footer>IRON PULSE · Rekod disimpan pada peranti ini. Video memerlukan internet. Pasang melalui Chrome → menu ⋮ → Install app / Add to Home screen.</footer>
 <script>
-const plans={A:[["Leg Press","Kaki & paha","Turunkan platform terkawal; lutut ikut arah jari kaki dan jangan kunci lutut."],["Chest Press","Dada & triceps","Laraskan pemegang paras dada; tolak dan kembali perlahan, jangan hentak."],["Lat Pulldown","Belakang & biceps","Tarik bar ke dada atas; siku ke bawah, jangan tarik ke belakang leher."],["Seated Leg Curl","Belakang paha","Pastikan pad sesuai; tarik tumit ke bawah dan kembali perlahan."],["Seated Cable Row","Belakang","Duduk tegak; tarik ke arah perut tanpa menghayun badan."]],B:[["Leg Extension","Paha depan","Luruskan kaki terkawal; jangan tendang atau hentak beban."],["Shoulder Press","Bahu & triceps","Tolak ke atas tanpa melengkungkan belakang; guna julat selesa."],["Glute Bridge","Punggung & pinggul","Baring, lutut bengkok; angkat pinggul tanpa melengkungkan pinggang berlebihan."],["Seated Cable Row","Belakang","Tarik pemegang ke arah perut; kekalkan badan stabil."],["Triceps Pushdown","Belakang lengan","Siku rapat badan; tolak tali ke bawah dan kembali perlahan."]]};
+const tutorial='c5LkcjEeNlo';
+const plans={A:[
+["Leg Press","Kaki & paha","Turunkan platform terkawal; lutut ikut arah jari kaki dan jangan kunci lutut.",60,"Video bab Leg Press"],
+["Chest Press","Dada & triceps","Laraskan pemegang paras dada; tolak dan kembali perlahan, jangan hentak.",501,"Video bab Chest Press"],
+["Lat Pulldown","Belakang & biceps","Tarik bar ke dada atas; siku ke bawah, jangan tarik ke belakang leher.",265,"Video bab Lat Pulldown"],
+["Seated Leg Curl","Belakang paha","Pastikan pad sesuai; tarik tumit ke bawah dan kembali perlahan.",0,"Panduan mesin gym beginner (bab khusus leg curl tidak ditandakan)"],
+["Seated Cable Row","Belakang","Duduk tegak; tarik ke arah perut tanpa menghayun badan.",430,"Video bab Seated Cable Row"]
+],B:[
+["Leg Extension","Paha depan","Luruskan kaki terkawal; jangan tendang atau hentak beban.",0,"Panduan mesin gym beginner (bab khusus leg extension tidak ditandakan)"],
+["Shoulder Press","Bahu & triceps","Tolak ke atas tanpa melengkungkan belakang; guna julat selesa.",690,"Video bab Shoulder Press"],
+["Glute Bridge","Punggung & pinggul","Baring, lutut bengkok; angkat pinggul tanpa melengkungkan pinggang berlebihan.",0,"Video demonstrasi khusus belum disediakan; ikut arahan bertulis dan minta jurulatih semak teknik."],
+["Seated Cable Row","Belakang","Tarik pemegang ke arah perut; kekalkan badan stabil.",430,"Video bab Seated Cable Row"],
+["Triceps Pushdown","Belakang lengan","Siku rapat badan; tolak tali ke bawah dan kembali perlahan.",1020,"Video bab Cable Tricep Extension"]
+]};
 let day="A";const $=id=>document.getElementById(id);
 for(let i=1;i<=8;i++){let o=document.createElement("option");o.value=i;o.textContent="Minggu "+i;$("week").append(o)}
 const storage=(k,v)=>{if(v===undefined)return JSON.parse(localStorage.getItem(k)||"null");localStorage.setItem(k,JSON.stringify(v))};
-function render(){ $("btnA").classList.toggle("active",day==="A");$("btnB").classList.toggle("active",day==="B");$("dayTitle").textContent=day==="A"?"Isnin / Jumaat":"Rabu";
-let k="ejamfit-"+$("week").value+"-"+day,done=storage(k)||[];$("list").innerHTML="";
-plans[day].forEach((x,i)=>{let label=document.createElement("label");label.className="exercise";let cb=document.createElement("input");cb.type="checkbox";cb.checked=done.includes(i);cb.addEventListener("change",()=>{let a=storage(k)||[];a=cb.checked?[...a,i]:a.filter(n=>n!==i);storage(k,a);render()});let d=document.createElement("div");let strong=document.createElement("strong");strong.textContent=(i+1)+". "+x[0]+" · 2 × 10–12";let span=document.createElement("span");span.className="muted";span.textContent=x[1];let p=document.createElement("p");p.className="muted";p.textContent=x[2];d.append(strong,span,p);label.append(cb,d);$("list").append(label)});
+function playVideo(x){$("videoTitle").textContent=x[0]+" — video demonstrasi";$("videoSub").textContent=x[4];$("player").src="https://www.youtube-nocookie.com/embed/"+tutorial+"?start="+x[3]+"&rel=0&autoplay=1";$("videoPanel").scrollIntoView({behavior:"smooth",block:"start"})}
+function render(){ $("btnA").classList.toggle("active",day==="A");$("btnB").classList.toggle("active",day==="B");$("dayTitle").textContent=day==="A"?"Isnin / Jumaat":"Rabu";let k="ejamfit-"+$("week").value+"-"+day,done=storage(k)||[];$("list").innerHTML="";
+plans[day].forEach((x,i)=>{let label=document.createElement("div");label.className="exercise";let cb=document.createElement("input");cb.type="checkbox";cb.checked=done.includes(i);cb.setAttribute("aria-label","Tandakan "+x[0]+" selesai");cb.addEventListener("change",()=>{let a=storage(k)||[];a=cb.checked?[...a,i]:a.filter(n=>n!==i);storage(k,a);render()});let d=document.createElement("div");d.className="exercise-main";let strong=document.createElement("strong");strong.textContent=(i+1)+". "+x[0]+" · 2 × 10–12";let span=document.createElement("span");span.className="muted";span.textContent=x[1];let p=document.createElement("p");p.className="muted";p.textContent=x[2];let v=document.createElement("button");v.className="video-btn";v.textContent="▶ Tonton video dalam app";v.onclick=()=>playVideo(x);d.append(strong,span,p,v);label.append(cb,d);$("list").append(label)});
 $("count").textContent=done.length+"/5 selesai";$("bar").style.width=(done.length*20)+"%"}
 $("btnA").onclick=()=>{day="A";render()};$("btnB").onclick=()=>{day="B";render()};$("week").onchange=render;$("reset").onclick=()=>{localStorage.removeItem("ejamfit-"+$("week").value+"-"+day);render()};
 function showWeights(){let a=storage("ejamfit-weights")||[];$("weights").innerHTML=a.length?a.slice().reverse().map(x=>x.date+" — <b>"+x.kg+" kg</b>").join("<br>"):"Belum ada rekod."}
 $("saveWeight").onclick=()=>{let v=parseFloat($("weight").value);if(!v||v<1||v>300){alert("Masukkan berat yang sah.");return}let a=storage("ejamfit-weights")||[];a.push({date:new Date().toLocaleDateString("ms-MY"),kg:v});storage("ejamfit-weights",a);$("weight").value="";showWeights()};
-if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
-render();showWeights();
+if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));render();showWeights();
 </script></body></html>
