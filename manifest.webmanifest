@@ -1,12 +1,13 @@
 {
   "name": "IRON PULSE",
   "short_name": "IRON PULSE",
-  "description": "Your personal fitness companion · Beginner gym plan 8 minggu.",
+  "description": "Your Personal Fitness Companion - Version 3.0",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f3f7f5",
   "theme_color": "#102832",
+  "orientation": "portrait",
   "icons": [
     {
       "src": "icon-192.png",
