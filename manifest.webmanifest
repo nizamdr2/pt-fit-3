@@ -1,12 +1,12 @@
 
 {
-  "name": "Ejam Fit",
-  "short_name": "Ejam Fit",
-  "description": "Pelan latihan gym 8 minggu Ejam",
+  "name": "IRON PULSE",
+  "short_name": "IRON PULSE",
+  "description": "Your Personal Fitness Companion",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f3f7f5",
+  "background_color": "#172b35",
   "theme_color": "#172b35",
   "icons": [
     {
